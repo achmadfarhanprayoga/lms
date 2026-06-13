@@ -1,0 +1,1322 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EduTech - Platform Sistem Pembelajaran Digital Masa Kini yang Modern, Responsif, dan Interaktif. Temukan kemudahan belajar online kapan saja dan di mana saja."
+    />
+    <title>EduTech - Sistem Pembelajaran Digital Masa Kini</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- STICKY NAVBAR -->
+    <header class="header">
+      <div class="container navbar-container">
+        <a href="#home" class="logo" id="logo-nav">
+          <i class="fa-solid fa-graduation-cap logo-icon"></i>
+          <span>Edu<span class="text-primary">Tech</span></span>
+        </a>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li>
+              <a href="#home" class="nav-link active"
+                ><i class="fa-solid fa-house"></i> Beranda</a
+              >
+            </li>
+            <li>
+              <a href="#jadwal" class="nav-link"
+                ><i class="fa-solid fa-calendar-days"></i> Jadwal</a
+              >
+            </li>
+            <li>
+              <a href="#absen" class="nav-link"
+                ><i class="fa-solid fa-clipboard-user"></i> Absen</a
+              >
+            </li>
+            <li>
+              <a href="#tugas" class="nav-link"
+                ><i class="fa-solid fa-tasks"></i> Tugas</a
+              >
+            </li>
+            <li>
+              <a href="#materi" class="nav-link"
+                ><i class="fa-solid fa-book-open"></i> Materi</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#materi" class="btn btn-primary btn-nav">Mulai Belajar</a>
+          <!-- Hamburger Menu for Mobile -->
+          <button
+            class="hamburger"
+            id="hamburger-btn"
+            aria-label="Menu navigasi"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION SIDEBAR -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- SECTION 1: BERANDA (HERO) -->
+      <section id="home" class="hero-section section-reveal">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="badge-tech">
+              <i class="fa-solid fa-bolt"></i> Pembelajaran Berbasis Masa Depan
+            </div>
+            <h1 class="hero-title">
+              Sistem Pembelajaran
+              <span class="gradient-text">Digital</span> Modern
+            </h1>
+            <p class="hero-description">
+              EduTech menyajikan platform pembelajaran modern, efisien, dan
+              fleksibel. Akses materi sekolah, pantau jadwal pelajaran, kerjakan
+              tugas, dan catat absensi dalam satu platform terintegrasi.
+            </p>
+            <div class="hero-buttons">
+              <a href="#materi" class="btn btn-primary btn-large">
+                <i class="fa-solid fa-play-circle btn-icon"></i> Mulai Belajar
+              </a>
+              <a href="#jadwal" class="btn btn-outline btn-large">
+                <i class="fa-solid fa-calendar btn-icon"></i> Lihat Jadwal
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number">10K+</span>
+                <span class="stat-label">Siswa Aktif</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">Materi Pilihan</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Tingkat Kelulusan</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <!-- Tech Education SVG Illustration -->
+            <svg
+              viewBox="0 0 600 500"
+              width="100%"
+              height="100%"
+              class="hero-svg"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <!-- Gradients -->
+                <linearGradient
+                  id="blueGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#3b82f6" />
+                  <stop offset="100%" stop-color="#1d4ed8" />
+                </linearGradient>
+                <linearGradient
+                  id="purpleGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#8b5cf6" />
+                  <stop offset="100%" stop-color="#6d28d9" />
+                </linearGradient>
+                <linearGradient
+                  id="glowGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.4" />
+                  <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <!-- Background Tech Glow -->
+              <circle
+                cx="300"
+                cy="250"
+                r="220"
+                fill="url(#glowGrad)"
+                filter="blur(20px)"
+              />
+
+              <!-- Floating Tech Elements -->
+              <g class="float-animation-1">
+                <!-- Cloud Computing -->
+                <rect
+                  x="80"
+                  y="80"
+                  width="70"
+                  height="70"
+                  rx="15"
+                  fill="#ffffff"
+                  box-shadow="0 10px 20px rgba(0,0,0,0.1)"
+                  filter="drop-shadow(0px 8px 16px rgba(59, 130, 246, 0.15))"
+                />
+                <path
+                  d="M103 125a12 12 0 0 1 24 0a10 10 0 0 1 14 10a10 10 0 0 1-10 10h-28a10 10 0 0 1-10-10a10 10 0 0 1 10-10z"
+                  fill="#2563eb"
+                  transform="translate(-5, -12) scale(0.9)"
+                />
+              </g>
+
+              <g class="float-animation-2">
+                <!-- Graduation Cap -->
+                <rect
+                  x="440"
+                  y="100"
+                  width="80"
+                  height="80"
+                  rx="20"
+                  fill="#ffffff"
+                  filter="drop-shadow(0px 8px 16px rgba(139, 92, 246, 0.15))"
+                />
+                <path d="M480 125 l-20 10 l20 10 l20 -10 z" fill="#8b5cf6" />
+                <path
+                  d="M465 140 v10 c0 5 7 10 15 10 s15 -5 15 -10 v-10"
+                  fill="#6d28d9"
+                />
+                <path d="M490 135 v18" stroke="#f59e0b" stroke-width="2" />
+                <circle cx="490" cy="154" r="3" fill="#f59e0b" />
+              </g>
+
+              <g class="float-animation-3">
+                <!-- Code Tag Box -->
+                <rect
+                  x="470"
+                  y="320"
+                  width="70"
+                  height="70"
+                  rx="15"
+                  fill="#ffffff"
+                  filter="drop-shadow(0px 8px 16px rgba(16, 185, 129, 0.15))"
+                />
+                <text
+                  x="490"
+                  y="362"
+                  font-family="'Poppins', sans-serif"
+                  font-weight="bold"
+                  font-size="24"
+                  fill="#10b981"
+                >
+                  &lt;/&gt;
+                </text>
+              </g>
+
+              <!-- Main Screen/Device -->
+              <g>
+                <!-- Stand -->
+                <path d="M250 420 l100 0 l-20 -40 l-60 0 z" fill="#e2e8f0" />
+                <rect
+                  x="230"
+                  y="420"
+                  width="140"
+                  height="12"
+                  rx="6"
+                  fill="#cbd5e1"
+                />
+                <!-- Laptop Frame -->
+                <rect
+                  x="130"
+                  y="160"
+                  width="340"
+                  height="230"
+                  rx="20"
+                  fill="#1e293b"
+                  stroke="#64748b"
+                  stroke-width="4"
+                />
+                <!-- Laptop Screen -->
+                <rect
+                  x="145"
+                  y="175"
+                  width="310"
+                  height="200"
+                  rx="10"
+                  fill="#0f172a"
+                />
+                <!-- Screen Content/UI -->
+                <rect
+                  x="160"
+                  y="190"
+                  width="80"
+                  height="8"
+                  rx="4"
+                  fill="#38bdf8"
+                />
+                <!-- Educational Dashboard UI Simulator -->
+                <rect
+                  x="160"
+                  y="210"
+                  width="135"
+                  height="70"
+                  rx="8"
+                  fill="#1e293b"
+                  opacity="0.8"
+                />
+                <circle cx="180" cy="245" r="15" fill="url(#blueGrad)" />
+                <rect
+                  x="205"
+                  y="235"
+                  width="75"
+                  height="6"
+                  rx="3"
+                  fill="#ffffff"
+                />
+                <rect
+                  x="205"
+                  y="250"
+                  width="50"
+                  height="5"
+                  rx="2"
+                  fill="#64748b"
+                />
+
+                <rect
+                  x="310"
+                  y="210"
+                  width="130"
+                  height="70"
+                  rx="8"
+                  fill="#1e293b"
+                  opacity="0.8"
+                />
+                <circle cx="330" cy="245" r="15" fill="url(#purpleGrad)" />
+                <rect
+                  x="355"
+                  y="235"
+                  width="70"
+                  height="6"
+                  rx="3"
+                  fill="#ffffff"
+                />
+                <rect
+                  x="355"
+                  y="250"
+                  width="40"
+                  height="5"
+                  rx="2"
+                  fill="#64748b"
+                />
+
+                <rect
+                  x="160"
+                  y="295"
+                  width="280"
+                  height="65"
+                  rx="8"
+                  fill="#3b82f6"
+                  fill-opacity="0.1"
+                  stroke="#3b82f6"
+                  stroke-width="1"
+                />
+                <text
+                  x="175"
+                  y="325"
+                  font-family="'Poppins', sans-serif"
+                  font-size="12"
+                  font-weight="600"
+                  fill="#38bdf8"
+                >
+                  Progres Belajar Anda Hari Ini
+                </text>
+                <rect
+                  x="175"
+                  y="338"
+                  width="250"
+                  height="6"
+                  rx="3"
+                  fill="#334155"
+                />
+                <rect
+                  x="175"
+                  y="338"
+                  width="190"
+                  height="6"
+                  rx="3"
+                  fill="#3b82f6"
+                />
+                <circle cx="365" cy="341" r="5" fill="#60a5fa" />
+
+                <!-- Webcam -->
+                <circle cx="300" cy="167" r="4" fill="#475569" />
+                <circle cx="300" cy="167" r="1.5" fill="#10b981" />
+              </g>
+
+              <!-- Student Girl/Boy Avatar Outline (Vector style) -->
+              <g transform="translate(10, 10)">
+                <!-- Abstract book pile in corner -->
+                <rect
+                  x="70"
+                  y="320"
+                  width="90"
+                  height="15"
+                  rx="3"
+                  fill="#fb7185"
+                  transform="rotate(-10, 70, 320)"
+                />
+                <rect
+                  x="75"
+                  y="332"
+                  width="95"
+                  height="15"
+                  rx="3"
+                  fill="#f59e0b"
+                  transform="rotate(-5, 75, 332)"
+                />
+                <rect
+                  x="70"
+                  y="347"
+                  width="105"
+                  height="18"
+                  rx="4"
+                  fill="#10b981"
+                />
+              </g>
+
+              <!-- Floating bubbles -->
+              <circle
+                cx="280"
+                cy="110"
+                r="8"
+                fill="#f59e0b"
+                opacity="0.6"
+                class="float-animation-2"
+              />
+              <circle
+                cx="380"
+                cy="140"
+                r="12"
+                fill="#3b82f6"
+                opacity="0.4"
+                class="float-animation-1"
+              />
+              <circle
+                cx="120"
+                cy="280"
+                r="6"
+                fill="#10b981"
+                opacity="0.7"
+                class="float-animation-3"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: JADWAL PELAJARAN -->
+      <section
+        id="jadwal"
+        class="schedule-section section-padding section-reveal"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge">Agenda</span>
+            <h2 class="section-title">Jadwal Pelajaran</h2>
+            <p class="section-subtitle">
+              Pantau dan kelola aktivitas akademik Anda setiap harinya agar
+              belajar lebih terstruktur.
+            </p>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="modern-table">
+              <thead>
+                <tr>
+                  <th><i class="fa-solid fa-calendar-day icon-th"></i> Hari</th>
+                  <th>
+                    <i class="fa-solid fa-book icon-th"></i> Mata Pelajaran
+                  </th>
+                  <th><i class="fa-solid fa-clock icon-th"></i> Jam Belajar</th>
+                  <th>
+                    <i class="fa-solid fa-chalkboard-user icon-th"></i> Guru
+                    Pengampu
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="day-cell"><strong>Senin</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-blue-light text-blue"
+                        ><i class="fa-solid fa-calculator"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Matematika Wajib</span>
+                        <span class="subject-tag">Inti</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 08:00 - 09:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">BS</span>
+                      <span>Budi Santoso, M.Pd.</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Senin</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-purple-light text-purple"
+                        ><i class="fa-solid fa-atom"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Fisika</span>
+                        <span class="subject-tag">Peminatan</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 10:00 - 11:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">RW</span>
+                      <span>Rina Wijaya, S.Pd.</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Selasa</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-amber-light text-amber"
+                        ><i class="fa-solid fa-language"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Bahasa Inggris</span>
+                        <span class="subject-tag">Umum</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 08:00 - 09:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">JD</span>
+                      <span>John Doe, M.Hum.</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Selasa</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-rose-light text-rose"
+                        ><i class="fa-solid fa-flask"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Kimia</span>
+                        <span class="subject-tag">Peminatan</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 10:00 - 11:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">AF</span>
+                      <span>Dr. Ahmad Fauzi</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Rabu</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-emerald-light text-emerald"
+                        ><i class="fa-solid fa-code"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Pemrograman Web</span>
+                        <span class="subject-tag">Keahlian</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 08:00 - 10:00
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">EP</span>
+                      <span>Eko Prasetyo, S.Kom.</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Kamis</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-teal-light text-teal"
+                        ><i class="fa-solid fa-dna"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Biologi</span>
+                        <span class="subject-tag">Peminatan</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 08:00 - 09:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">SA</span>
+                      <span>Siti Aminah, M.Si.</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="day-cell"><strong>Jumat</strong></td>
+                  <td>
+                    <div class="subject-info">
+                      <span class="subject-icon bg-indigo-light text-indigo"
+                        ><i class="fa-solid fa-landmark"></i
+                      ></span>
+                      <div>
+                        <span class="subject-name">Sejarah Indonesia</span>
+                        <span class="subject-tag">Umum</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="time-cell">
+                    <i class="fa-regular fa-clock"></i> 08:00 - 09:30
+                  </td>
+                  <td>
+                    <div class="teacher-info">
+                      <span class="teacher-avatar">JS</span>
+                      <span>Joko Susilo, M.Pd.</span>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: ABSENSI -->
+      <section
+        id="absen"
+        class="attendance-section section-padding bg-light section-reveal"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge bg-emerald-light text-emerald"
+              >Kehadiran</span
+            >
+            <h2 class="section-title">Absensi Siswa</h2>
+            <p class="section-subtitle">
+              Pantau tingkat kehadiran Anda pada semester ini untuk
+              mempertahankan hasil yang optimal.
+            </p>
+          </div>
+
+          <div class="attendance-layout">
+            <!-- Progress Card (Left Side) -->
+            <div class="attendance-progress-card">
+              <h3>Rangkuman Persentase Kehadiran</h3>
+              <div class="circular-progress-wrapper">
+                <!-- Circular Progress Bar -->
+                <div
+                  class="circular-progress"
+                  id="attendance-circular"
+                  data-percent="92"
+                >
+                  <div class="value-container" id="attendance-percent-text">
+                    0%
+                  </div>
+                </div>
+              </div>
+              <p class="progress-info-text">
+                Hebat! Kehadiran Anda berada di atas batas minimal kelulusan
+                (80%).
+              </p>
+              <div class="attendance-summary-badges">
+                <div class="summary-badge-item">
+                  <span class="badge-num text-emerald">23 Hari</span>
+                  <span class="badge-lbl">Total Hadir</span>
+                </div>
+                <div class="summary-badge-item">
+                  <span class="badge-num text-blue">1 Hari</span>
+                  <span class="badge-lbl">Izin</span>
+                </div>
+                <div class="summary-badge-item">
+                  <span class="badge-num text-amber">1 Hari</span>
+                  <span class="badge-lbl">Sakit</span>
+                </div>
+                <div class="summary-badge-item">
+                  <span class="badge-num text-rose">0 Hari</span>
+                  <span class="badge-lbl">Alpha</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Attendance List (Right Side) -->
+            <div class="attendance-list-container">
+              <h3>Detail Kehadiran per Mata Pelajaran</h3>
+              <div class="attendance-list">
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i
+                        class="fa-solid fa-calculator text-blue icon-margin"
+                      ></i>
+                      Matematika Wajib</span
+                    >
+                    <span class="badge badge-success">Hadir</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="95"
+                        style="background-color: var(--emerald)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">95%</span>
+                  </div>
+                </div>
+
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i class="fa-solid fa-atom text-purple icon-margin"></i>
+                      Fisika</span
+                    >
+                    <span class="badge badge-warning">Sakit</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="88"
+                        style="background-color: var(--amber)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">88%</span>
+                  </div>
+                </div>
+
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i
+                        class="fa-solid fa-language text-amber icon-margin"
+                      ></i>
+                      Bahasa Inggris</span
+                    >
+                    <span class="badge badge-success">Hadir</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="98"
+                        style="background-color: var(--emerald)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">98%</span>
+                  </div>
+                </div>
+
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i class="fa-solid fa-flask text-rose icon-margin"></i>
+                      Kimia</span
+                    >
+                    <span class="badge badge-info">Izin</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="90"
+                        style="background-color: var(--blue)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">90%</span>
+                  </div>
+                </div>
+
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i class="fa-solid fa-code text-emerald icon-margin"></i>
+                      Pemrograman Web</span
+                    >
+                    <span class="badge badge-success">Hadir</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="100"
+                        style="background-color: var(--emerald)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">100%</span>
+                  </div>
+                </div>
+
+                <!-- Subject Attendance Item -->
+                <div class="attendance-item">
+                  <div class="attendance-item-info">
+                    <span class="item-subject"
+                      ><i class="fa-solid fa-dna text-teal icon-margin"></i>
+                      Biologi</span
+                    >
+                    <span class="badge badge-danger">Alpha</span>
+                  </div>
+                  <div class="attendance-item-progress">
+                    <div class="progress-bar-container">
+                      <div
+                        class="progress-bar"
+                        data-progress="78"
+                        style="background-color: var(--rose)"
+                      ></div>
+                    </div>
+                    <span class="progress-text">78%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: TUGAS -->
+      <section id="tugas" class="tasks-section section-padding section-reveal">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge bg-rose-light text-rose">Evaluasi</span>
+            <h2 class="section-title">Daftar Tugas Mandiri</h2>
+            <p class="section-subtitle">
+              Selesaikan tugas tepat waktu untuk melatih pemahaman Anda terhadap
+              setiap materi pelajaran.
+            </p>
+          </div>
+
+          <div class="tasks-grid">
+            <!-- Task Card 1 (Selesai) -->
+            <div class="task-card card-hover shadow-sm border-top-success">
+              <div class="task-header">
+                <span class="task-subject text-emerald"
+                  ><i class="fa-solid fa-code"></i> Pemrograman Web</span
+                >
+                <span class="task-badge badge-success">Selesai</span>
+              </div>
+              <h3 class="task-title">Portofolio Responsif</h3>
+              <p class="task-desc">
+                Buatlah struktur website portofolio pribadi yang responsif
+                menggunakan HTML dan CSS murni dengan layout Flexbox atau Grid.
+              </p>
+              <div class="task-footer">
+                <div class="task-deadline text-muted">
+                  <i class="fa-regular fa-clock"></i> Tenggat: 15 Jun 2026
+                </div>
+                <div class="task-action-indicator text-success">
+                  <i class="fa-solid fa-circle-check"></i> Sudah Dikumpulkan
+                </div>
+              </div>
+            </div>
+
+            <!-- Task Card 2 (Sedang Dikerjakan) -->
+            <div class="task-card card-hover shadow-sm border-top-warning">
+              <div class="task-header">
+                <span class="task-subject text-purple"
+                  ><i class="fa-solid fa-atom"></i> Fisika</span
+                >
+                <span class="task-badge badge-warning">Sedang Dikerjakan</span>
+              </div>
+              <h3 class="task-title">Latihan Dinamika Newton</h3>
+              <p class="task-desc">
+                Kerjakan soal latihan Bab 3 tentang Dinamika Gerak halaman 45
+                nomor 1 sampai 10 di buku tulis, kemudian kumpulkan dalam format
+                PDF.
+              </p>
+              <div class="task-footer">
+                <div class="task-deadline text-warning">
+                  <i class="fa-regular fa-clock"></i> Tenggat: 18 Jun 2026
+                </div>
+                <div class="task-action-indicator text-warning">
+                  <i class="fa-solid fa-spinner fa-spin"></i> Dalam Pengerjaan
+                </div>
+              </div>
+            </div>
+
+            <!-- Task Card 3 (Belum Dikerjakan) -->
+            <div class="task-card card-hover shadow-sm border-top-danger">
+              <div class="task-header">
+                <span class="task-subject text-blue"
+                  ><i class="fa-solid fa-calculator"></i> Matematika Wajib</span
+                >
+                <span class="task-badge badge-danger">Belum Dikerjakan</span>
+              </div>
+              <h3 class="task-title">Analisis Persamaan Kuadrat</h3>
+              <p class="task-desc">
+                Menyelesaikan 5 studi kasus penyelesaian akar-akar persamaan
+                kuadrat menggunakan rumus ABC lengkap dengan grafik fungsinya.
+              </p>
+              <div class="task-footer">
+                <div class="task-deadline text-danger">
+                  <i class="fa-regular fa-clock"></i> Tenggat: 20 Jun 2026
+                </div>
+                <div class="task-action-indicator text-danger">
+                  <i class="fa-regular fa-circle"></i> Belum Dikerjakan
+                </div>
+              </div>
+            </div>
+
+            <!-- Task Card 4 (Selesai) -->
+            <div class="task-card card-hover shadow-sm border-top-success">
+              <div class="task-header">
+                <span class="task-subject text-amber"
+                  ><i class="fa-solid fa-language"></i> Bahasa Inggris</span
+                >
+                <span class="task-badge badge-success">Selesai</span>
+              </div>
+              <h3 class="task-title">Essay: Tech in Education</h3>
+              <p class="task-desc">
+                Tulis sebuah esai orisinal minimal 300 kata berbahasa Inggris
+                dengan topik "The Role of Technology in Modern Education
+                Classroom".
+              </p>
+              <div class="task-footer">
+                <div class="task-deadline text-muted">
+                  <i class="fa-regular fa-clock"></i> Tenggat: 14 Jun 2026
+                </div>
+                <div class="task-action-indicator text-success">
+                  <i class="fa-solid fa-circle-check"></i> Sudah Dikumpulkan
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: MATERI -->
+      <section
+        id="materi"
+        class="materials-section section-padding bg-light section-reveal"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge bg-blue-light text-blue"
+              >Sumber Belajar</span
+            >
+            <h2 class="section-title">Modul Materi Pembelajaran</h2>
+            <p class="section-subtitle">
+              Temukan ribuan artikel, tutorial, dan catatan materi pelajaran
+              secara mudah dan cepat.
+            </p>
+          </div>
+
+          <!-- SEARCH AND FILTER CONTROLS -->
+          <div class="search-filter-wrapper">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input
+                type="text"
+                id="search-materi"
+                placeholder="Cari judul materi atau mata pelajaran..."
+                aria-label="Cari materi"
+              />
+              <button
+                class="clear-search"
+                id="clear-search-btn"
+                style="display: none"
+                aria-label="Hapus pencarian"
+              >
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <div class="category-filters">
+              <button class="filter-btn active" data-filter="all">Semua</button>
+              <button class="filter-btn" data-filter="web">Web</button>
+              <button class="filter-btn" data-filter="sains">Sains</button>
+              <button class="filter-btn" data-filter="bahasa">Bahasa</button>
+              <button class="filter-btn" data-filter="umum">Umum</button>
+            </div>
+          </div>
+
+          <!-- MATERIALS GRID -->
+          <div class="materials-grid" id="materials-grid">
+            <!-- Material Card 1 -->
+            <div
+              class="material-card card-hover"
+              data-category="web"
+              data-title="pengenalan html css dasar"
+              data-subject="pemrograman web"
+            >
+              <div class="material-header bg-emerald-light text-emerald">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-code"></i> Pemrograman Web</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 10 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">Pengenalan HTML & CSS Dasar</h3>
+                <p class="material-desc">
+                  Pelajari blok pembangun web modern. Memahami struktur dasar
+                  dokumen HTML5 beserta selektor dan penataan visual dasar
+                  menggunakan CSS3.
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="html-css"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material Card 2 -->
+            <div
+              class="material-card card-hover"
+              data-category="sains"
+              data-title="hukum newton dinamika gerak"
+              data-subject="fisika"
+            >
+              <div class="material-header bg-purple-light text-purple">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-atom"></i> Fisika</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 15 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">Hukum Newton & Dinamika Gerak</h3>
+                <p class="material-desc">
+                  Pemahaman mendalam mengenai Hukum Newton I, II, dan III.
+                  Dilengkapi dengan persamaan matematis gaya dan contoh
+                  penerapannya dalam kehidupan sehari-hari.
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="hukum-newton"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material Card 3 -->
+            <div
+              class="material-card card-hover"
+              data-category="sains"
+              data-title="rumus abc persamaan kuadrat"
+              data-subject="matematika"
+            >
+              <div class="material-header bg-blue-light text-blue">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-calculator"></i> Matematika</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 12 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">
+                  Metode Rumus ABC Persamaan Kuadrat
+                </h3>
+                <p class="material-desc">
+                  Temukan cara mudah mencari akar-akar persamaan kuadrat
+                  menggunakan metode rumus ABC secara sistematis beserta
+                  pembuktian rumusnya.
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="rumus-abc"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material Card 4 -->
+            <div
+              class="material-card card-hover"
+              data-category="bahasa"
+              data-title="grammar tenses simple present past"
+              data-subject="bahasa inggris"
+            >
+              <div class="material-header bg-amber-light text-amber">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-language"></i> Bahasa Inggris</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 8 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">
+                  Grammar: Tenses & Struktur Kalimat
+                </h3>
+                <p class="material-desc">
+                  Kuasai penggunaan Simple Present, Simple Past, dan Simple
+                  Future Tense. Memahami perbedaan struktur verbal dan nominal
+                  dengan mudah.
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="english-tenses"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material Card 5 -->
+            <div
+              class="material-card card-hover"
+              data-category="sains"
+              data-title="struktur sel hewan tumbuhan organel"
+              data-subject="biologi"
+            >
+              <div class="material-header bg-teal-light text-teal">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-dna"></i> Biologi</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 14 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">Struktur Sel Hewan & Tumbuhan</h3>
+                <p class="material-desc">
+                  Mengeksplorasi bagian-bagian terkecil makhluk hidup. Pelajari
+                  perbedaan organel sel hewan dan tumbuhan seperti dinding sel,
+                  vakuola, dan plastida.
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="struktur-sel"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material Card 6 -->
+            <div
+              class="material-card card-hover"
+              data-category="sains"
+              data-title="reaksi redoks bilangan oksidasi"
+              data-subject="kimia"
+            >
+              <div class="material-header bg-rose-light text-rose">
+                <span class="material-subject"
+                  ><i class="fa-solid fa-flask"></i> Kimia</span
+                >
+                <span class="read-time"
+                  ><i class="fa-regular fa-clock"></i> 11 Menit</span
+                >
+              </div>
+              <div class="material-body">
+                <h3 class="material-title">Konsep Dasar Reaksi Redoks</h3>
+                <p class="material-desc">
+                  Memahami konsep reaksi reduksi dan oksidasi berdasarkan
+                  pengikatan oksigen, transfer elektron, dan perubahan bilangan
+                  oksidasi (biloks).
+                </p>
+              </div>
+              <div class="material-footer">
+                <button
+                  class="btn btn-outline btn-full btn-read"
+                  data-id="reaksi-redoks"
+                >
+                  Baca Materi
+                  <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- NO RESULTS STATE -->
+          <div class="no-results" id="no-results-message">
+            <i class="fa-solid fa-face-frown search-empty-icon"></i>
+            <h4>Materi tidak ditemukan</h4>
+            <p>
+              Maaf, kami tidak dapat menemukan materi dengan kata kunci "<span
+                id="search-query-text"
+              ></span
+              >". Silakan coba kata kunci lain.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <i class="fa-solid fa-graduation-cap logo-icon"></i>
+            <span>Edu<span class="text-primary">Tech</span></span>
+          </a>
+          <p class="footer-desc">
+            Platform pembelajaran digital modern yang dirancang untuk
+            mempermudah kegiatan belajar-mengajar bagi siswa dan guru secara
+            efektif dan inovatif.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="social-link" aria-label="Twitter"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" class="social-link" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Menu Pintas</h4>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#jadwal">Jadwal Pelajaran</a></li>
+            <li><a href="#absen">Absensi Kehadiran</a></li>
+            <li><a href="#tugas">Tugas Mandiri</a></li>
+            <li><a href="#materi">Materi Pembelajaran</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Kontak & Bantuan</h4>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i> Jl. Pendidikan Raya No.
+              45, Jakarta
+            </li>
+            <li><i class="fa-solid fa-phone"></i> +62 (21) 555-0199</li>
+            <li><i class="fa-solid fa-envelope"></i> info@edutech.sch.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+          <p>&copy; 2026 EduTech. Hak Cipta Dilindungi Undang-Undang.</p>
+          <p>
+            Designed with <i class="fa-solid fa-heart text-rose"></i> using Pure
+            HTML, CSS, and JS
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- INTERACTIVE MATERIAL MODAL (POP-UP) -->
+    <div class="modal" id="material-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-badge" id="modal-badge">
+            <span id="modal-subject-icon"></span>
+            <span id="modal-subject-text"></span>
+          </div>
+          <button
+            class="close-modal"
+            id="close-modal-btn"
+            aria-label="Tutup modal"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="modal-body-content">
+          <h2 class="modal-title" id="modal-title">Judul Materi</h2>
+          <div class="modal-meta">
+            <span class="modal-meta-item"
+              ><i class="fa-regular fa-user"></i> Tim EduTech</span
+            >
+            <span class="modal-meta-item"
+              ><i class="fa-regular fa-clock"></i>
+              <span id="modal-read-time">10</span> menit</span
+            >
+          </div>
+          <div class="modal-text" id="modal-text">
+            <!-- Dynamic material content will be inserted here -->
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" id="close-modal-footer-btn">
+            Selesai Membaca
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS SCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
